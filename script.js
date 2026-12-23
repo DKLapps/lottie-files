@@ -1,6 +1,6 @@
-const githubApi = "https://api.github.com/repos/dkicekeeper/lottie-files/contents/";
+const githubApi = "https://api.github.com/repos/DKLapps/lottie-files/contents/";
 // Use explicit branch on jsDelivr to avoid redirects and ensure proper CORS/content-type
-const cdnPrefix = "https://cdn.jsdelivr.net/gh/dkicekeeper/lottie-files@main/";
+const cdnPrefix = "https://cdn.jsdelivr.net/gh/DKLapps/lottie-files@main/";
 
 async function loadAnimations() {
   const res = await fetch(githubApi);
